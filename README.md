@@ -12,13 +12,13 @@
 
 ## About Me
 
-I've spent the past five years in the U.S. Army working in
+I've spent the past five years in the Army working in 
 all-source intelligence, security management, and team leadership.
 Much of my work has involved researching complex problems,
 identifying what matters, and helping others make informed decisions.
 
-I'm currently learning full-stack development through VetBoss
-as part of the Department of Defense SkillBridge program.
+I'm currently learning full-stack development as 
+part of the Department of Defense SkillBridge program.
 I recently earned my HTML and CSS certification and am
 currently studying JavaScript.
 
@@ -95,7 +95,7 @@ My military experience includes work in the following areas.
 
 **Professional tools**
 
-Palantir GAIA, Microsoft SharePoint, and Microsoft Office.
+Palantir GAIA, Virtual Studio Code, Microsoft SharePoint, and Microsoft Office.
 
 ## Connect
 
