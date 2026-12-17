@@ -95,7 +95,7 @@ My military experience includes work in the following areas.
 
 **Professional tools**
 
-Palantir GAIA, Virtual Studio Code, Microsoft SharePoint, and Microsoft Office.
+Palantir GAIA, Visual Studio Code, Microsoft SharePoint, and Microsoft Office.
 
 ## Connect
 
