@@ -1,70 +1,34 @@
-<h1 align="center">Patrick J. Gouker II</h1>
+# Patrick J. Gouker II
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/patrick-gouker">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
+**[patrickgouker.com](https://patrickgouker.com/)** · [Start a project](https://patrickgouker.com/#contact) · [Résumé](https://patrickgouker.com/resume.html) · [LinkedIn](https://www.linkedin.com/in/patrick-gouker/)
 
-## About Me
+I'm Pat. I design and build websites for small businesses, and I'm open to freelance projects and full-time front-end roles.
 
-I've spent five years in the U.S. Army working in all-source intelligence,
-security management and team leadership. I'm currently studying full-stack
-development through VetBoss as part of the DoD SkillBridge program.
+During five years in Army intelligence, I trained 11 teams to use analytics software. When something got in their way, I worked with the vendor to explain what needed to change. Eventually, I wanted to build those fixes myself.
 
-I earned my HTML and CSS certification in December 2026 and am currently
-learning JavaScript.
+## [My web design portfolio](https://patrickgouker.com/)
 
-## Featured Project
+How quickly can you tell what a business does and where it works?
 
-### [Next Chapter](https://github.com/patgouker/next-chapter)
+Try the **Before** and **After** switch on my homepage. I wrote two introductions for a fictional landscaping business in Lafayette, Louisiana. One opens with “Welcome to our website.” The other opens with “Backyard gardens in Lafayette.” I also changed “Read more” to “Request a quote” so homeowners know what happens next.
 
-When I started preparing to leave the Army, I had plenty of resources
-available to me. Keeping track of them was another story.
+I built the site with HTML, CSS and JavaScript. The contact form asks one question at a time and lets you review and edit your answers before sending.
 
-I started building Next Chapter to help Soldiers find the information
-they need and understand when to act on it. The website brings together
-transition deadlines and resources for employment, education, healthcare
-and benefits.
+## [Next Chapter](https://github.com/patgouker/next-chapter) · In development
 
-I'm building the first version entirely with HTML and CSS.
+When I started preparing to leave the Army, I had plenty of bookmarks. What I couldn't tell at a glance was which deadline came first.
 
-**Current features**
+I'm building a free guide that organizes transition tasks by time remaining. Soldiers can scan the timeline, open a task and follow the link to the official resource. I used HTML `<details>` and `<summary>` so the timeline works without JavaScript.
 
-- Expandable transition timeline
-- Directory of official government resources
-- Responsive layouts for desktop, tablet and mobile devices
-- Light and dark themes
-- Keyboard navigation and reduced-motion support
+One issue I ran into was the sticky navigation covering headings when someone followed a link. I adjusted the scroll spacing and added visible keyboard focus indicators. I'm still testing how the layout holds up with larger text.
 
-During development, I corrected issues with keyboard focus indicators
-and adjusted the page layout to prevent the sticky navigation bar from
-covering content.
+[Read the case study](https://patrickgouker.com/next-chapter.html) · [Explore the code and roadmap](https://github.com/patgouker/next-chapter)
 
-[View the source code and development roadmap](https://github.com/patgouker/next-chapter)
+## Coursework
 
-## Languages and Tools
+I'm studying full-stack development through VetBoss as part of DoD SkillBridge. I earned my HTML and CSS certification in December 2026 and am learning JavaScript. React, MySQL and Python are next in the program.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+- **[Fieldnote Supply Co.](https://github.com/patgouker/fieldnote-supply-co)** · My first website from scratch. Drawing on my experience as an Eagle Scout, I built a responsive gear guide for first-time overnight hikers.
+- **[Liberty Outdoor Living](https://github.com/patgouker/Patrick_Gouker_LibertyOutdoorLivingWebsite)** · A three-page site where visitors can compare patio furniture packages, check store hours and plan a visit. I used one shared stylesheet across all three pages.
 
-## Additional Projects
-
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [Fieldnote Supply Co.](https://github.com/patgouker/fieldnote-supply-co) | A responsive gear guide for first-time overnight hikers. My final project for the VetBoss HTML and CSS course. | HTML, CSS |
-| [Liberty Outdoor Living](https://github.com/patgouker/Patrick_Gouker_LibertyOutdoorLivingWebsite) | A three-page patio furniture website with product comparisons, store hours and information for visitors. | HTML, CSS |
-
-## Technical Training
-
-| Subject | Progress |
-| --- | --- |
-| HTML and CSS | Certified |
-| JavaScript | In progress |
-| React | Upcoming |
-| MySQL | Upcoming |
-| Python | Upcoming |
+**Tools I use** · Git, GitHub, VS Code and Chrome DevTools
